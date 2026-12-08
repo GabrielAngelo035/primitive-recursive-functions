@@ -2,7 +2,7 @@
 
 int x,y;
 
-#include <stdio.h>
+int ant(int x);
 
 int sucessora(int n){
     // printf("Valor de n: %d\n",n);
